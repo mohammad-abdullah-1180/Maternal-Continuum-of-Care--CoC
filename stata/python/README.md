@@ -1,6 +1,6 @@
 # Python Spatial Analysis
 
-This folder contains Python scripts and Google Colab notebooks for geospatial analysis of maternal Continuum of Care (CoC) dropout patterns in Bangladesh using BDHS 2022 data.
+This folder contains Python scripts for geospatial analysis of maternal Continuum of Care (CoC) dropout patterns in Bangladesh using BDHS 2022 data.
 
 ## Analysis workflow
 - Spatial data preparation and validation
