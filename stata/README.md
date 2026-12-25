@@ -1,6 +1,6 @@
 # Stata Analysis
 
-This folder contains Stata 17 scripts for data preparation, maternal Continuum of Care (CoC) construction, individual- and community-level variable development, survey-weighted descriptive analysis, and spatial dataset preparation using BDHS 2022 data.
+This folder contains Stata scripts for data preparation, maternal Continuum of Care (CoC) construction, individual- and community-level variable development, survey-weighted descriptive analysis, and spatial dataset preparation using BDHS 2022 data.
 
 ## Analysis workflow
 - BDHS 2022 data preparation and cleaning
